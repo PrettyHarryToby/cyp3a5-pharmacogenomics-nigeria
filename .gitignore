@@ -1,0 +1,27 @@
+# Data — never commit; too large, and freely downloadable
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Genomic file formats
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+
+# Keep placeholders in results
+!results/figures/.gitkeep
+!results/tables/.gitkeep
+
+# R and Python noise
+.Rhistory
+.RData
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
