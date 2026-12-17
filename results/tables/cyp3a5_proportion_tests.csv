@@ -1,0 +1,4 @@
+"comparison","freq1","freq2","diff_pp","ci_low_pp","ci_high_pp","p_value"
+"YRI vs CEU",0.8333,0.0404,79.29,73.13,85.45,3.1e-58
+"YRI vs ESN",0.8333,0.8939,-6.06,-13.11,0.99,0.1
+"CEU vs GBR",0.0404,0.0549,-1.45,-6.28,3.37,0.671
