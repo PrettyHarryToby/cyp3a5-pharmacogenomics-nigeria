@@ -132,19 +132,23 @@ point estimates run that way.
 
 Requires conda. Creates an environment with the necessary tools:
 
+```
 conda config --add channels bioconda
 conda config --add channels conda-forge
 conda config --set channel_priority strict
 conda create -n popgen -y plink2 plink bcftools samtools r-base
 conda activate popgen
+```
 
 
 Then run the scripts in order from the project root:
 
+```
 ./scripts/01_download_data.sh
 ./scripts/02_make_population_lists.sh
 ./scripts/03_compute_frequencies.sh
 Rscript scripts/04_proportion_tests.R
+```
 
 
 Outputs are written to `results/tables/`.
